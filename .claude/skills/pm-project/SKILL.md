@@ -17,7 +17,7 @@ description: "Obsidian PM vault에서 새 프로젝트를 생성하는 스킬. �
 
 `projects/{yyyyMMdd}_{project_name}/` 형식으로 디렉토리를 생성한다.
 - `yyyyMMdd`는 **오늘 날짜** 기준
-- `project_name`은 사용자가 지정한 이름 (영문 kebab-case 권장, 한글도 허용)
+- `project_name`은 사용자가 지정한 이름 (영문 snake_case 권장, 한글도 허용)
 
 ### 3. requirements.md 생성
 

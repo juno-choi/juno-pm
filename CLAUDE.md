@@ -21,7 +21,7 @@ Obsidian 기반의 프로젝트 관리(PM) vault. 소프트웨어 프로젝트�
 ## Skills (워크플로우)
 
 - **pm-project**: 프로젝트 생성. requirements와 PRD를 빈 템플릿으로 자동 생성
-- **pm-tech_spec**: requirements와 PRD를 참고하여 테크스펙 템플릿에 맞게 생성
+- **pm-tech-spec**: requirements와 PRD를 참고하여 테크스펙 템플릿에 맞게 생성
 - **pm-outputs**: 프로젝트 종료 시 outputs으로 이동 및 상태 처리
 
 ## Working Rules
